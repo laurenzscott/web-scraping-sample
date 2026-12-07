@@ -1,7 +1,7 @@
 SCRAPE NOTES - books.toscrape.com
 
-  started (UTC) ........ 2026-11-30T19:22:31Z
-  finished (UTC) ....... 2026-11-30T19:23:24Z
+  started (UTC) ........ 2026-12-07T19:44:55Z
+  finished (UTC) ....... 2026-12-07T19:45:48Z
   pages read ........... 50
   listings read ........ 1000
   duplicates removed ... 0  (rule: same url)
